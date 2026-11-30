@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hobby Baby Park</title>
+<meta name="description" content="Hobby Baby Park - divertimento per bambini a Villaricca. Orari, offerte, attrazioni e prenotazioni.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#10142d;--purple:#6c42d8;--cyan:#31c6d5;--pink:#ff639d;--yellow:#ffd45a;--ink:#20233d;--muted:#646982;--paper:#f5f6ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Montserrat,sans-serif;background:var(--paper);color:var(--ink)}a{text-decoration:none;color:inherit}
+header{background:var(--navy);color:white;position:sticky;top:0;z-index:10;box-shadow:0 5px 22px #11142d30}
+.nav{max-width:1180px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.logo{font:900 1.25rem Poppins,sans-serif;color:var(--yellow)}nav{display:flex;gap:8px;flex-wrap:wrap}nav a{padding:10px 13px;border-radius:20px;font-size:.88rem;font-weight:700}nav a:hover{background:#ffffff20}
+.hero{background:linear-gradient(120deg,#171b42ed,#5834b8d9),url('immagini/giostra.jpg') center/cover;color:white;text-align:center;padding:90px 20px 85px}
+.hero-inner{max-width:900px;margin:auto}.eyebrow{font-weight:800;letter-spacing:2px;color:var(--yellow);text-transform:uppercase}.hero h1{font:900 clamp(2.5rem,7vw,5rem) Poppins,sans-serif;line-height:1.08;margin:14px 0}.hero p{font-size:clamp(1.05rem,2.4vw,1.35rem);line-height:1.7;max-width:720px;margin:0 auto 28px}
+.btn{display:inline-block;background:var(--yellow);color:#29213f;padding:14px 22px;border-radius:14px;font-weight:900;margin:5px}.btn.secondary{background:white;color:var(--purple)}
+.container{max-width:1180px;margin:auto;padding:58px 22px}.section-title{text-align:center;margin:0 auto 32px}.section-title h2{font:900 clamp(1.8rem,4vw,2.7rem) Poppins,sans-serif;margin:0 0 10px;color:var(--navy)}.section-title p{color:var(--muted);font-size:1.03rem;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.card{background:white;border-radius:22px;padding:27px;box-shadow:0 10px 30px #22264a12;border:1px solid #e8e9f5}.card h3{font:800 1.25rem Poppins,sans-serif;color:var(--purple);margin:0 0 13px}.card p,.card li{line-height:1.7;color:#454963}.big{font-size:1.13rem;font-weight:700}.icon{font-size:2rem;margin-bottom:10px}.offer{background:linear-gradient(135deg,#fff3c8,#fff);border:2px solid #ffe18a}.offer strong{color:#8b5a00}.highlight{background:linear-gradient(135deg,#191d43,#5637aa);color:white}.highlight h2,.highlight h3{color:white}.highlight p{color:#f0edff}
+.pills{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.pill{background:#eeeaff;color:#5637aa;border-radius:30px;padding:9px 13px;font-weight:800;font-size:.9rem}
+.attractions .card{text-align:center}.attractions .emoji{font-size:3.3rem}.socials{display:flex;gap:12px;flex-wrap:wrap}.socials a{padding:12px 16px;border-radius:12px;background:#eeeaff;color:#5033a5;font-weight:800}
+form{display:grid;gap:13px}label{font-weight:700;font-size:.93rem}input,select,textarea{width:100%;padding:13px 14px;border:1px solid #d8d9e8;border-radius:11px;font:inherit;background:white;color:var(--ink)}button{border:0;cursor:pointer;font:800 1rem Montserrat,sans-serif;background:var(--yellow);color:#29213f;padding:15px;border-radius:12px}button:hover,.btn:hover{filter:brightness(.96);transform:translateY(-1px)}
+.notice{background:#fff7d9;padding:14px;border-radius:12px;color:#604a10;line-height:1.6}.muted{color:var(--muted)}.event-list{display:grid;gap:12px}.event{padding:17px;background:#f4f1ff;border-radius:14px}.event strong{color:var(--purple)}
+footer{background:var(--navy);color:#e9e9fa;padding:35px 20px;text-align:center;line-height:1.8}footer a{color:var(--yellow)}
+#feste{scroll-margin-top:90px}section[id]{scroll-margin-top:85px}
+@media(max-width:720px){.grid{grid-template-columns:1fr}.nav{justify-content:center}.hero{padding:65px 18px}.container{padding:42px 17px}nav{justify-content:center}nav a{font-size:.8rem;padding:8px}}
+</style>
+
+<style>
+.icon-socials {display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap}
+.icon-socials .social-icon {width:62px;height:62px;display:flex;align-items:center;justify-content:center;border-radius:18px;background:#fff;border:1px solid #ddd;transition:transform .2s,box-shadow .2s}
+.icon-socials .social-icon:hover {transform:translateY(-4px);box-shadow:0 8px 20px #0002}
+.icon-socials .social-icon svg {width:34px;height:34px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.icon-socials .whatsapp {color:#25D366}
+.icon-socials .instagram {color:#E1306C}
+.icon-socials .tiktok {color:#111}
+.icon-socials .instagram .fill {fill:currentColor;stroke:none}
+</style>
+
+
+<style>
+.card.offer {
+    padding: 32px 26px !important;
+    min-height: 390px;
+    transform: scale(1.02);
+}
+.card.offer .offer-box {
+    background: linear-gradient(135deg,#fff3d6,#ffe3a3);
+    border: 2px solid #ffc247;
+    border-radius: 18px;
+    padding: 18px 12px;
+    margin: 18px 0;
+    text-align: center;
+}
+.card.offer .offer-title {
+    display: block;
+    font-size: 1.25rem;
+    color: #a34b00;
+    margin-bottom: 8px;
+}
+.card.offer .offer-price {
+    font-size: 3rem;
+    font-weight: 900;
+    color: #e85d04;
+    margin: 5px 0;
+    line-height: 1.1;
+}
+.card.offer .offer-description {
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: #333;
+    margin: 8px 0 0;
+}
+</style>
+
+
+<style>
+#informazioni .card:not(.offer) .big {
+    font-size: 1.45rem !important;
+    font-weight: 800 !important;
+    margin-top: 16px;
+    margin-bottom: 5px;
+}
+
+#informazioni .card:not(.offer) p:not(.big) {
+    font-size: 1.35rem;
+    font-weight: 700;
+    line-height: 1.5;
+}
+</style>
+
+
+<style>
+.card.offer .offer-days {
+    font-size: .85rem;
+    font-weight: 600;
+    color: #79552b;
+    margin: 10px 0 0;
+    line-height: 1.4;
+}
+</style>
+
+
+<style>
+#informazioni .card:not(.offer):has(.big) {
+    padding: 18px 14px !important;
+    min-height: unset !important;
+}
+
+#informazioni .card:not(.offer):has(.big) .big {
+    font-size: 1.65rem !important;
+    font-weight: 900 !important;
+    margin-top: 10px !important;
+    margin-bottom: 4px !important;
+}
+
+#informazioni .card:not(.offer):has(.big) p:not(.big) {
+    font-size: 1.65rem !important;
+    font-weight: 800 !important;
+    line-height: 1.4 !important;
+    margin-top: 4px !important;
+}
+</style>
+
+
+<style>
+#informazioni .card:not(.offer):has(.big) p:not(.big) {
+    font-size: 2.2rem !important;
+    font-weight: 900 !important;
+    line-height: 1.5 !important;
+    letter-spacing: 1px;
+}
+</style>
+
+
+<style>
+.attraction-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+.attraction-card {
+    padding: 14px;
+    overflow: hidden;
+    text-align: center;
+}
+.attraction-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+    border-radius: 15px;
+}
+.attraction-card h3 {
+    margin: 17px 0 8px;
+}
+.attraction-card p {
+    margin-bottom: 8px;
+}
+@media(max-width: 850px) {
+    .attraction-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+@media(max-width: 520px) {
+    .attraction-grid {
+        grid-template-columns: 1fr;
+    }
+    .attraction-card img {
+        height: 250px;
+    }
+}
+</style>
+
+
+<style>
+.festa-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+.festa-card {
+  text-align: center;
+  padding: 30px;
+}
+.festa-card .icon {
+  font-size: 2.8rem;
+}
+.festa-card h3 {
+  font-size: 1.4rem;
+}
+.festa-price {
+  color: var(--purple) !important;
+  font-size: 2.5rem;
+  font-weight: 900;
+  margin: 12px 0;
+}
+.festa-card ul {
+  display: inline-block;
+  text-align: left;
+  line-height: 1.9;
+}
+.festa-card.premium {
+  border: 2px solid var(--yellow);
+}
+.festa-info {
+  margin-top: 24px;
+}
+.festa-booking {
+  margin-top: 30px;
+  padding: 35px 20px;
+  border-radius: 22px;
+  background: linear-gradient(135deg,#191d43,#5637aa);
+  color: white;
+  text-align: center;
+}
+.festa-booking h2 {
+  font: 900 2rem Poppins,sans-serif;
+  color: var(--yellow);
+}
+.festa-booking p {
+  line-height: 1.7;
+}
+.festa-booking .btn {
+  margin: 8px;
+}
+@media(max-width:720px) {
+  .festa-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+
+
+<style>
+body {
+  background:
+    radial-gradient(ellipse at 10% 10%, rgba(255,190,210,.48), transparent 35%),
+    radial-gradient(ellipse at 90% 25%, rgba(130,210,255,.42), transparent 35%),
+    radial-gradient(ellipse at 15% 75%, rgba(255,220,130,.38), transparent 35%),
+    radial-gradient(ellipse at 90% 90%, rgba(190,160,255,.38), transparent 35%),
+    linear-gradient(135deg, #f8f5ff, #fff8f1 50%, #f0faff);
+  background-attachment: fixed;
+}
+
+.card {
+  background: rgba(255,255,255,.96);
+  border: 1px solid rgba(120,100,180,.12);
+  box-shadow: 0 8px 25px rgba(50,40,100,.08);
+}
+
+.festa-booking {
+  box-shadow: 0 12px 30px rgba(40,30,90,.18);
+}
+
+@media(max-width:720px) {
+  body {
+    background-attachment: scroll;
+  }
+}
+</style>
+
+</head>
+<body>
+<header><div class="nav">
+<a class="logo" href="#home">🎡 HOBBY BABY PARK</a>
+<nav>
+<a href="#home">Home</a><a href="#attrazioni">Attrazioni</a><a href="#eventi">Eventi</a><a href="#feste">Prenota</a><a href="#contatti">Contatti</a>
+</nav>
+</div></header>
+
+<main>
+<section class="hero" id="home"><div class="hero-inner">
+<div class="eyebrow">Il divertimento ti aspetta!</div>
+<h1 style="display:flex;align-items:center;justify-content:center;gap:65px;white-space:nowrap;font-size:clamp(2rem,6vw,3.8rem);font-weight:900;"><span style="font-size:1em;">🎡</span><span style="font-size:2em;">Hobby Baby Park</span><span style="font-size:1em;">🎡</span></h1>
+<p>Un luogo dedicato al divertimento dei più piccoli. Vieni a trovarci a Villaricca e scopri le nostre attrazioni e le offerte!</p>
+<a class="btn" href="#offerte">Scopri le offerte</a>
+<a class="btn secondary" href="#posizione">Come raggiungerci</a>
+</div></section>
+
+<section class="container" id="informazioni">
+<div class="section-title"><h2 style="font-size:2.5rem;font-weight:900;">📌 INFORMAZIONI 📌</h2><p>Orari, offerte, posizione e informazioni per organizzare la tua visita.</p></div>
+<div class="grid">
+<article class="card"><div class="icon">🕒</div><h3>Orari di apertura</h3>
+<p class="big">Lunedì – Venerdì</p><p>15:00 – 21:00</p>
+<p class="big" style="color:var(--purple) !important;">WEEKEND</p>
+<p class="big">Sabato – Domenica</p><p>10:00 – 13:30<br>16:00 – 00:00</p>
+</article>
+
+<article class="card offer" id="offerte">
+<div class="icon">🎟️</div>
+<h3>Le nostre offerte</h3>
+
+<div class="offer-box">
+<strong class="offer-title">OFFERTA</strong>
+<p class="offer-price">5 €</p>
+<p class="offer-description">8 gettoni + 2 in omaggio!</p>
+<p class="offer-days">Valida solo martedì, giovedì, sabato e domenica</p>
+</div>
+
+<div class="offer-box">
+<strong class="offer-title">OFFERTA DELLA SETTIMANA</strong>
+<p class="offer-price">5 €</p>
+<p class="offer-description">12 gettoni!</p>
+<p class="offer-days">Valida solo lunedì, mercoledì e venerdì</p>
+</div>
+</article>
+
+<article class="card" id="posizione"><div class="icon">📍</div><h3>Dove siamo</h3>
+<p class="big">Corso Europa 16/18</p><p>Villaricca, Napoli, Italia</p>
+<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hobby+Baby+Park%2C+Via+Raffaele+Granata+16%2C+Villaricca%2C+Napoli">Apri Google Maps</a>
+</article>
+<article class="card"><div class="icon">💬</div><h3>Contattaci</h3>
+<p>Per informazioni puoi scriverci direttamente sui nostri canali.</p>
+<div class="socials icon-socials" style="justify-content:center;">
+<a class="social-icon whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp" href="https://wa.me/393926066641?text=Ciao%20Hobby%20Baby%20Park!%20Vorrei%20avere%20informazioni.">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20l1.2-4.4A8.4 8.4 0 1 1 20 11.5Z"/><path d="M8.5 8.2c.3-.5.6-.5.9-.5h.4c.2 0 .4.1.5.4l.7 1.7c.1.2 0 .4-.1.6l-.5.6c-.2.2-.2.4 0 .6.5.9 1.2 1.6 2.1 2.1.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.2.1.3.3.3.5 0 .4-.2 1.1-.7 1.5-.5.4-1.1.6-1.8.5-1.1-.2-2.4-.8-3.7-2-1.3-1.2-2.1-2.6-2.3-3.7-.2-.7.1-1.5.7-2.1Z"/></svg>
+</a>
+<a class="social-icon instagram" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram" href="https://www.instagram.com/hobby.babypark/">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" class="fill"/></svg>
+</a>
+<a class="social-icon tiktok" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok" href="https://www.tiktok.com/@hobbybabypark">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v11.2a4.2 4.2 0 1 1-4-4.2"/><path d="M14 3c.4 3 2.2 4.8 5 5"/></svg>
+</a>
+</div>
+</article>
+</div>
+</section>
+
+
+<section class="container attractions" id="attrazioni">
+<div class="section-title">
+<h2>🎡 Le nostre attrazioni 🎠</h2>
+<p>Scopri alcune delle attrazioni presenti al parco.</p>
+</div>
+
+<div class="grid attraction-grid">
+
+<article class="card attraction-card">
+<img src="immagini/carosellino.jpg" alt="Carosellino">
+<h3>Carosellino</h3>
+<p>Un divertente giro tra animaletti e colori!</p>
+</article>
+
+<article class="card attraction-card">
+<img src="immagini/carosello.jpg" alt="Carosello">
+<h3>Carosello</h3>
+<p>Una giostra colorata per divertirsi insieme.</p>
+</article>
+
+<article class="card attraction-card">
+<img src="immagini/scoiattolo.jpg" alt="Scoiattolo">
+<h3>Scoiattolo</h3>
+<p>Un'avventura divertente per i più piccoli.</p>
+</article>
+
+<article class="card attraction-card">
+<img src="immagini/autoscontro.jpg" alt="Autoscontro">
+<h3>Autoscontro</h3>
+<p>Divertimento a bordo delle macchinine!</p>
+</article>
+
+<article class="card attraction-card">
+<img src="immagini/playground.jpg" alt="Playground">
+<h3>Playground</h3>
+<p>Uno spazio per giocare e divertirsi.</p>
+</article>
+
+<article class="card attraction-card">
+<img src="immagini/paperelle.jpg" alt="Paperelle">
+<h3>Paperelle</h3>
+<p>Un'attrazione colorata e divertente.</p>
+</article>
+
+</div>
+</section>
+
+
+<section class="container" id="eventi">
+<div class="section-title"><h2>Eventi e novità</h2><p>Qui troverai gli aggiornamenti pubblicati dal parco.</p></div>
+<div id="eventList" class="event-list"><div class="card muted">Al momento non ci sono eventi pubblicati. Seguici sui social per tutte le novità!</div></div>
+</section>
+
+
+<section class="container" id="feste">
+  <div class="section-title">
+    <h2>🎉 Divertiti qui con la tua festa!</h2>
+    <p>Festeggia con noi e scegli il bracciale più adatto alla tua festa!</p>
+  </div>
+
+  <div class="grid festa-grid">
+
+    <article class="card festa-card">
+      <div class="icon">🎟️</div>
+      <h3>Bracciale Standard</h3>
+      <p class="festa-price">10 €</p>
+      <p><strong>Durata:</strong> 1 ora</p>
+      <p>Accesso a tutte le giostre, tranne:</p>
+      <ul>
+        <li>Paperelle</li>
+        <li>Autoscontro</li>
+        <li>Scoiattolo</li>
+      </ul>
+    </article>
+
+    <article class="card festa-card premium">
+      <div class="icon">⭐</div>
+      <h3>Bracciale Premium</h3>
+      <p class="festa-price">15 €</p>
+      <p><strong>Durata:</strong> 1 ora</p>
+      <p>Accesso a tutte le giostre, tranne:</p>
+      <ul>
+        <li>Paperelle</li>
+      </ul>
+    </article>
+
+  </div>
+
+  <article class="card festa-info">
+    <h3>🍕 Cibo e bevande</h3>
+    <p>Il cibo deve essere portato dai festeggiati.</p>
+    <p><strong>Le bibite devono essere obbligatoriamente acquistate presso il nostro parco.</strong></p>
+
+    <div class="pills">
+      <span class="pill">🥤 Coca-Cola / Fanta grande: 3 €</span>
+      <span class="pill">💧 Acqua grande: 2 €</span>
+    </div>
+  </article>
+
+  <div class="festa-booking">
+    <h2>PRENOTA ORA</h2>
+    <p>Contattaci su WhatsApp per organizzare la tua festa!</p>
+    <a class="btn" target="_blank" rel="noopener"
+       href="https://wa.me/393926066641?text=Ciao%20Hobby%20Baby%20Park!%20Vorrei%20prenotare%20una%20festa.">
+       +39 392 606 6641
+    </a>
+    <a class="btn secondary" href="https://wa.me/393911844580" target="_blank" rel="noopener">
+       +39 391 184 4580
+    </a>
+  </div>
+</section>
+
+
+<section class="container" id="contatti">
+<div class="section-title"><h2>📱 Seguici e resta aggiornato ✨</h2><p>Per domande, informazioni e novità, siamo sui social.</p></div>
+<div class="card" style="text-align:center"><div class="socials icon-socials" style="justify-content:center;">
+<a class="social-icon whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp" href="https://wa.me/393926066641?text=Ciao%20Hobby%20Baby%20Park!%20Vorrei%20avere%20informazioni.">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20l1.2-4.4A8.4 8.4 0 1 1 20 11.5Z"/><path d="M8.5 8.2c.3-.5.6-.5.9-.5h.4c.2 0 .4.1.5.4l.7 1.7c.1.2 0 .4-.1.6l-.5.6c-.2.2-.2.4 0 .6.5.9 1.2 1.6 2.1 2.1.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.2.1.3.3.3.5 0 .4-.2 1.1-.7 1.5-.5.4-1.1.6-1.8.5-1.1-.2-2.4-.8-3.7-2-1.3-1.2-2.1-2.6-2.3-3.7-.2-.7.1-1.5.7-2.1Z"/></svg>
+</a>
+<a class="social-icon instagram" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram" href="https://www.instagram.com/hobby.babypark/">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" class="fill"/></svg>
+</a>
+<a class="social-icon tiktok" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok" href="https://www.tiktok.com/@hobbybabypark">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v11.2a4.2 4.2 0 1 1-4-4.2"/><path d="M14 3c.4 3 2.2 4.8 5 5"/></svg>
+</a>
+</div></div>
+</section>
+</main>
+<footer>© <span id="year"></span> Hobby Baby Park · Corso Europa 16/18, Villaricca, Napoli, Italia<br><a href="admin.html">Area amministratore</a></footer>
+
+<script>
+const STORAGE_BOOKINGS='hbp_bookings';
+const STORAGE_EVENTS='hbp_events';
+document.getElementById('year').textContent=new Date().getFullYear();
+
+function getBookings(){try{return JSON.parse(localStorage.getItem(STORAGE_BOOKINGS)||'[]')}catch(e){return []}}
+function getEvents(){try{return JSON.parse(localStorage.getItem(STORAGE_EVENTS)||'[]')}catch(e){return []}}
+
+function renderEvents(){
+ const box=document.getElementById('eventList'), events=getEvents();
+ if(!events.length){box.innerHTML='<div class="card muted">Al momento non ci sono eventi pubblicati. Seguici sui social per tutte le novità!</div>';return}
+ box.innerHTML=events.slice().sort((a,b)=>(a.date||'').localeCompare(b.date||'')).map(e=>`<article class="event"><strong>${escapeHtml(e.title)}</strong><div>${escapeHtml(e.date||'')}</div><p>${escapeHtml(e.description||'')}</p></article>`).join('');
+}
+function escapeHtml(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+renderEvents();
+
+const dateInput=document.getElementById('date');
+const today=new Date();dateInput.min=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+function updateEstimate(){
+ const n=Number(document.getElementById('children').value||0);
+ document.getElementById('estimate').textContent=`Totale previsto: ${70+20*n} € (70 € sala + ${20*n} € per ${n} bambini). Acconto minimo: 20 €.`;
+}
+document.getElementById('children').addEventListener('input',updateEstimate);
+
+document.getElementById('bookingForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const date=dateInput.value, day=new Date(date+'T12:00:00').getDay();
+ if(day===0||day===6){alert('Le feste si possono prenotare solo dal lunedì al venerdì.');return}
+ const children=Number(document.getElementById('children').value), deposit=Number(document.getElementById('deposit').value);
+ if(children<1||children>40){alert('Inserisci un numero di bambini valido.');return}
+ if(deposit<20){alert('L’acconto minimo è di 20 €.');return}
+ const bookings=getBookings();
+ if(bookings.some(b=>b.date===date && b.status!=='annullata')){alert('Per questa data risulta già una prenotazione o richiesta. Contatta il parco per informazioni.');return}
+ const booking={id:Date.now(),name:document.getElementById('parent').value.trim(),phone:document.getElementById('phone').value.trim(),date,time:document.getElementById('time').value,children,deposit,total:70+20*children,notes:document.getElementById('notes').value.trim(),status:'in attesa',created:new Date().toISOString()};
+ bookings.push(booking);localStorage.setItem(STORAGE_BOOKINGS,JSON.stringify(bookings));
+ alert('Richiesta salvata in questo browser. Per confermarla contatta il parco su WhatsApp.');
+ e.target.reset();updateEstimate();
+});
+</script>
+</body></html>
